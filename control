@@ -1,0 +1,9 @@
+Package: com.recomp.bubblebobble
+Name: Bubble Bobble (NES Recomp)
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Native 32-bit iOS 6 static recompilation port of Bubble Bobble (NES) built on Junior-Jones/Bubble-Bobble-NES-Static-Recomp. Requires a user-supplied Bubble Bobble (USA) .nes ROM.
+Maintainer: farid1991 (iOS6 port)
+Author: Junior-Jones (Recomp) / farid1991 (iOS 6 Port)
+Section: Games
+Depends: firmware (>= 6.0)

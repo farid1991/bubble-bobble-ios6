@@ -1,0 +1,6 @@
+.theos/
+packages/
+build-ios6/
+rom/
+*.deb
+*.patch
